@@ -78,7 +78,7 @@
   <tr>
     <td style="padding:8px;">/limite check</td>
     <td style="padding:8px;">Verifica limite do item na mão</td>
-    <td style="padding:8px;">op</td>
+    <td style="padding:8px;">Não requer OP</td>
     <td style="padding:8px;">/limite check</td>
   </tr>
   <tr>
